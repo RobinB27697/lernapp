@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namens-Trainer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<button onclick="resetName()">Name ändern</button>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✏️ Namens-Trainer</h1>
+
+    <div id="start">
+
+        <input
+            type="text"
+            id="nameInput"
+            placeholder="Name eingeben">
+
+        <button onclick="start()">Los geht's</button>
+
+    </div>
+
+    <div id="trainer" class="hidden">
+
+        <h2>Schreibe diesen Buchstaben:</h2>
+
+      <div class="trace-area">
+
+    <div id="letter"></div>
+
+    <div class="canvas-wrapper">
+        <canvas id="canvas" width="500" height="300"></canvas>
+    </div>
+
+</div>
+
+        <button onclick="nextLetter()">Geschafft ✔</button>
+
+    </div>
+
+    <div id="finish" class="hidden">
+
+        <h2>🎉 Super gemacht!</h2>
+
+        <button onclick="location.reload()">Nochmal</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
